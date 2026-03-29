@@ -5923,21 +5923,21 @@ export namespace Prisma {
   }
 
   export type EvasionPlanAvgAggregateOutputType = {
-    requiredDeltaV_m_s: number | null
-    newExpectedMissDistance_km: number | null
+    requiredDeltaVMS: number | null
+    newExpectedMissDistanceKm: number | null
   }
 
   export type EvasionPlanSumAggregateOutputType = {
-    requiredDeltaV_m_s: number | null
-    newExpectedMissDistance_km: number | null
+    requiredDeltaVMS: number | null
+    newExpectedMissDistanceKm: number | null
   }
 
   export type EvasionPlanMinAggregateOutputType = {
     id: string | null
     maneuverEpoch: Date | null
     thrustDirection: string | null
-    requiredDeltaV_m_s: number | null
-    newExpectedMissDistance_km: number | null
+    requiredDeltaVMS: number | null
+    newExpectedMissDistanceKm: number | null
     collisionGroupId: string | null
   }
 
@@ -5945,8 +5945,8 @@ export namespace Prisma {
     id: string | null
     maneuverEpoch: Date | null
     thrustDirection: string | null
-    requiredDeltaV_m_s: number | null
-    newExpectedMissDistance_km: number | null
+    requiredDeltaVMS: number | null
+    newExpectedMissDistanceKm: number | null
     collisionGroupId: string | null
   }
 
@@ -5954,29 +5954,29 @@ export namespace Prisma {
     id: number
     maneuverEpoch: number
     thrustDirection: number
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
     collisionGroupId: number
     _all: number
   }
 
 
   export type EvasionPlanAvgAggregateInputType = {
-    requiredDeltaV_m_s?: true
-    newExpectedMissDistance_km?: true
+    requiredDeltaVMS?: true
+    newExpectedMissDistanceKm?: true
   }
 
   export type EvasionPlanSumAggregateInputType = {
-    requiredDeltaV_m_s?: true
-    newExpectedMissDistance_km?: true
+    requiredDeltaVMS?: true
+    newExpectedMissDistanceKm?: true
   }
 
   export type EvasionPlanMinAggregateInputType = {
     id?: true
     maneuverEpoch?: true
     thrustDirection?: true
-    requiredDeltaV_m_s?: true
-    newExpectedMissDistance_km?: true
+    requiredDeltaVMS?: true
+    newExpectedMissDistanceKm?: true
     collisionGroupId?: true
   }
 
@@ -5984,8 +5984,8 @@ export namespace Prisma {
     id?: true
     maneuverEpoch?: true
     thrustDirection?: true
-    requiredDeltaV_m_s?: true
-    newExpectedMissDistance_km?: true
+    requiredDeltaVMS?: true
+    newExpectedMissDistanceKm?: true
     collisionGroupId?: true
   }
 
@@ -5993,8 +5993,8 @@ export namespace Prisma {
     id?: true
     maneuverEpoch?: true
     thrustDirection?: true
-    requiredDeltaV_m_s?: true
-    newExpectedMissDistance_km?: true
+    requiredDeltaVMS?: true
+    newExpectedMissDistanceKm?: true
     collisionGroupId?: true
     _all?: true
   }
@@ -6089,8 +6089,8 @@ export namespace Prisma {
     id: string
     maneuverEpoch: Date
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
     collisionGroupId: string
     _count: EvasionPlanCountAggregateOutputType | null
     _avg: EvasionPlanAvgAggregateOutputType | null
@@ -6117,8 +6117,8 @@ export namespace Prisma {
     id?: boolean
     maneuverEpoch?: boolean
     thrustDirection?: boolean
-    requiredDeltaV_m_s?: boolean
-    newExpectedMissDistance_km?: boolean
+    requiredDeltaVMS?: boolean
+    newExpectedMissDistanceKm?: boolean
     collisionGroupId?: boolean
     collisionGroup?: boolean | CollisionGroupDefaultArgs<ExtArgs>
   }, ExtArgs["result"]["evasionPlan"]>
@@ -6127,8 +6127,8 @@ export namespace Prisma {
     id?: boolean
     maneuverEpoch?: boolean
     thrustDirection?: boolean
-    requiredDeltaV_m_s?: boolean
-    newExpectedMissDistance_km?: boolean
+    requiredDeltaVMS?: boolean
+    newExpectedMissDistanceKm?: boolean
     collisionGroupId?: boolean
     collisionGroup?: boolean | CollisionGroupDefaultArgs<ExtArgs>
   }, ExtArgs["result"]["evasionPlan"]>
@@ -6137,8 +6137,8 @@ export namespace Prisma {
     id?: boolean
     maneuverEpoch?: boolean
     thrustDirection?: boolean
-    requiredDeltaV_m_s?: boolean
-    newExpectedMissDistance_km?: boolean
+    requiredDeltaVMS?: boolean
+    newExpectedMissDistanceKm?: boolean
     collisionGroupId?: boolean
     collisionGroup?: boolean | CollisionGroupDefaultArgs<ExtArgs>
   }, ExtArgs["result"]["evasionPlan"]>
@@ -6147,12 +6147,12 @@ export namespace Prisma {
     id?: boolean
     maneuverEpoch?: boolean
     thrustDirection?: boolean
-    requiredDeltaV_m_s?: boolean
-    newExpectedMissDistance_km?: boolean
+    requiredDeltaVMS?: boolean
+    newExpectedMissDistanceKm?: boolean
     collisionGroupId?: boolean
   }
 
-  export type EvasionPlanOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "maneuverEpoch" | "thrustDirection" | "requiredDeltaV_m_s" | "newExpectedMissDistance_km" | "collisionGroupId", ExtArgs["result"]["evasionPlan"]>
+  export type EvasionPlanOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "maneuverEpoch" | "thrustDirection" | "requiredDeltaVMS" | "newExpectedMissDistanceKm" | "collisionGroupId", ExtArgs["result"]["evasionPlan"]>
   export type EvasionPlanInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     collisionGroup?: boolean | CollisionGroupDefaultArgs<ExtArgs>
   }
@@ -6172,8 +6172,8 @@ export namespace Prisma {
       id: string
       maneuverEpoch: Date
       thrustDirection: string
-      requiredDeltaV_m_s: number
-      newExpectedMissDistance_km: number
+      requiredDeltaVMS: number
+      newExpectedMissDistanceKm: number
       collisionGroupId: string
     }, ExtArgs["result"]["evasionPlan"]>
     composites: {}
@@ -6602,8 +6602,8 @@ export namespace Prisma {
     readonly id: FieldRef<"EvasionPlan", 'String'>
     readonly maneuverEpoch: FieldRef<"EvasionPlan", 'DateTime'>
     readonly thrustDirection: FieldRef<"EvasionPlan", 'String'>
-    readonly requiredDeltaV_m_s: FieldRef<"EvasionPlan", 'Float'>
-    readonly newExpectedMissDistance_km: FieldRef<"EvasionPlan", 'Float'>
+    readonly requiredDeltaVMS: FieldRef<"EvasionPlan", 'Float'>
+    readonly newExpectedMissDistanceKm: FieldRef<"EvasionPlan", 'Float'>
     readonly collisionGroupId: FieldRef<"EvasionPlan", 'String'>
   }
     
@@ -8033,8 +8033,8 @@ export namespace Prisma {
     id: 'id',
     maneuverEpoch: 'maneuverEpoch',
     thrustDirection: 'thrustDirection',
-    requiredDeltaV_m_s: 'requiredDeltaV_m_s',
-    newExpectedMissDistance_km: 'newExpectedMissDistance_km',
+    requiredDeltaVMS: 'requiredDeltaVMS',
+    newExpectedMissDistanceKm: 'newExpectedMissDistanceKm',
     collisionGroupId: 'collisionGroupId'
   };
 
@@ -8357,8 +8357,8 @@ export namespace Prisma {
     id?: StringFilter<"EvasionPlan"> | string
     maneuverEpoch?: DateTimeFilter<"EvasionPlan"> | Date | string
     thrustDirection?: StringFilter<"EvasionPlan"> | string
-    requiredDeltaV_m_s?: FloatFilter<"EvasionPlan"> | number
-    newExpectedMissDistance_km?: FloatFilter<"EvasionPlan"> | number
+    requiredDeltaVMS?: FloatFilter<"EvasionPlan"> | number
+    newExpectedMissDistanceKm?: FloatFilter<"EvasionPlan"> | number
     collisionGroupId?: StringFilter<"EvasionPlan"> | string
     collisionGroup?: XOR<CollisionGroupScalarRelationFilter, CollisionGroupWhereInput>
   }
@@ -8367,8 +8367,8 @@ export namespace Prisma {
     id?: SortOrder
     maneuverEpoch?: SortOrder
     thrustDirection?: SortOrder
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
     collisionGroupId?: SortOrder
     collisionGroup?: CollisionGroupOrderByWithRelationInput
   }
@@ -8381,8 +8381,8 @@ export namespace Prisma {
     NOT?: EvasionPlanWhereInput | EvasionPlanWhereInput[]
     maneuverEpoch?: DateTimeFilter<"EvasionPlan"> | Date | string
     thrustDirection?: StringFilter<"EvasionPlan"> | string
-    requiredDeltaV_m_s?: FloatFilter<"EvasionPlan"> | number
-    newExpectedMissDistance_km?: FloatFilter<"EvasionPlan"> | number
+    requiredDeltaVMS?: FloatFilter<"EvasionPlan"> | number
+    newExpectedMissDistanceKm?: FloatFilter<"EvasionPlan"> | number
     collisionGroup?: XOR<CollisionGroupScalarRelationFilter, CollisionGroupWhereInput>
   }, "id" | "collisionGroupId">
 
@@ -8390,8 +8390,8 @@ export namespace Prisma {
     id?: SortOrder
     maneuverEpoch?: SortOrder
     thrustDirection?: SortOrder
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
     collisionGroupId?: SortOrder
     _count?: EvasionPlanCountOrderByAggregateInput
     _avg?: EvasionPlanAvgOrderByAggregateInput
@@ -8407,8 +8407,8 @@ export namespace Prisma {
     id?: StringWithAggregatesFilter<"EvasionPlan"> | string
     maneuverEpoch?: DateTimeWithAggregatesFilter<"EvasionPlan"> | Date | string
     thrustDirection?: StringWithAggregatesFilter<"EvasionPlan"> | string
-    requiredDeltaV_m_s?: FloatWithAggregatesFilter<"EvasionPlan"> | number
-    newExpectedMissDistance_km?: FloatWithAggregatesFilter<"EvasionPlan"> | number
+    requiredDeltaVMS?: FloatWithAggregatesFilter<"EvasionPlan"> | number
+    newExpectedMissDistanceKm?: FloatWithAggregatesFilter<"EvasionPlan"> | number
     collisionGroupId?: StringWithAggregatesFilter<"EvasionPlan"> | string
   }
 
@@ -8721,8 +8721,8 @@ export namespace Prisma {
     id?: string
     maneuverEpoch: Date | string
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
     collisionGroup: CollisionGroupCreateNestedOneWithoutEvasionPlanInput
   }
 
@@ -8730,8 +8730,8 @@ export namespace Prisma {
     id?: string
     maneuverEpoch: Date | string
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
     collisionGroupId: string
   }
 
@@ -8739,8 +8739,8 @@ export namespace Prisma {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
     collisionGroup?: CollisionGroupUpdateOneRequiredWithoutEvasionPlanNestedInput
   }
 
@@ -8748,8 +8748,8 @@ export namespace Prisma {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
     collisionGroupId?: StringFieldUpdateOperationsInput | string
   }
 
@@ -8757,8 +8757,8 @@ export namespace Prisma {
     id?: string
     maneuverEpoch: Date | string
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
     collisionGroupId: string
   }
 
@@ -8766,16 +8766,16 @@ export namespace Prisma {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
   }
 
   export type EvasionPlanUncheckedUpdateManyInput = {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
     collisionGroupId?: StringFieldUpdateOperationsInput | string
   }
 
@@ -9122,22 +9122,22 @@ export namespace Prisma {
     id?: SortOrder
     maneuverEpoch?: SortOrder
     thrustDirection?: SortOrder
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
     collisionGroupId?: SortOrder
   }
 
   export type EvasionPlanAvgOrderByAggregateInput = {
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
   }
 
   export type EvasionPlanMaxOrderByAggregateInput = {
     id?: SortOrder
     maneuverEpoch?: SortOrder
     thrustDirection?: SortOrder
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
     collisionGroupId?: SortOrder
   }
 
@@ -9145,14 +9145,14 @@ export namespace Prisma {
     id?: SortOrder
     maneuverEpoch?: SortOrder
     thrustDirection?: SortOrder
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
     collisionGroupId?: SortOrder
   }
 
   export type EvasionPlanSumOrderByAggregateInput = {
-    requiredDeltaV_m_s?: SortOrder
-    newExpectedMissDistance_km?: SortOrder
+    requiredDeltaVMS?: SortOrder
+    newExpectedMissDistanceKm?: SortOrder
   }
 
   export type SysInfoCountOrderByAggregateInput = {
@@ -9845,16 +9845,16 @@ export namespace Prisma {
     id?: string
     maneuverEpoch: Date | string
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
   }
 
   export type EvasionPlanUncheckedCreateWithoutCollisionGroupInput = {
     id?: string
     maneuverEpoch: Date | string
     thrustDirection: string
-    requiredDeltaV_m_s: number
-    newExpectedMissDistance_km: number
+    requiredDeltaVMS: number
+    newExpectedMissDistanceKm: number
   }
 
   export type EvasionPlanCreateOrConnectWithoutCollisionGroupInput = {
@@ -9921,16 +9921,16 @@ export namespace Prisma {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
   }
 
   export type EvasionPlanUncheckedUpdateWithoutCollisionGroupInput = {
     id?: StringFieldUpdateOperationsInput | string
     maneuverEpoch?: DateTimeFieldUpdateOperationsInput | Date | string
     thrustDirection?: StringFieldUpdateOperationsInput | string
-    requiredDeltaV_m_s?: FloatFieldUpdateOperationsInput | number
-    newExpectedMissDistance_km?: FloatFieldUpdateOperationsInput | number
+    requiredDeltaVMS?: FloatFieldUpdateOperationsInput | number
+    newExpectedMissDistanceKm?: FloatFieldUpdateOperationsInput | number
   }
 
   export type CollisionGroupCreateWithoutEvasionPlanInput = {

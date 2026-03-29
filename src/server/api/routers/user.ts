@@ -73,6 +73,7 @@ export const userRouter = createTRPCRouter({
           },
           include: {
             cdms: true,
+            satellites: true,
           },
         }),
       ]);
@@ -83,4 +84,46 @@ export const userRouter = createTRPCRouter({
       totalSatelliteCount: satelliteCount,
     };
   }),
+  getCollisionGroup: privateProcedure
+    .input(z.object({ id: z.string() }))
+    .query(async ({ ctx: { db, session }, input }) => {
+      const userId = session.id;
+
+      const collisionGroup = await db.collisionGroup.findUnique({
+        where: { id: input.id },
+        include: {
+          cdms: {
+            orderBy: { sourceCreatedAt: "asc" },
+          },
+          satellites: true,
+          EvasionPlan: true,
+        },
+      });
+
+      if (!collisionGroup) {
+        throw new TRPCError({
+          code: "NOT_FOUND",
+          message: "Collision group not found",
+        });
+      }
+
+      const userSatelliteIds = await db.satellite.findMany({
+        where: { user: { some: { id: userId } } },
+        select: { noradId: true },
+      });
+      const userNoradIds = new Set(userSatelliteIds.map((s) => s.noradId));
+
+      const belongsToUser = collisionGroup.satellites.some((s) =>
+        userNoradIds.has(s.noradId),
+      );
+
+      if (!belongsToUser) {
+        throw new TRPCError({
+          code: "FORBIDDEN",
+          message: "You don't have access to this collision group",
+        });
+      }
+
+      return collisionGroup;
+    }),
 });

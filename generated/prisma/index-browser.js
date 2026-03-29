@@ -157,8 +157,8 @@ exports.Prisma.EvasionPlanScalarFieldEnum = {
   id: 'id',
   maneuverEpoch: 'maneuverEpoch',
   thrustDirection: 'thrustDirection',
-  requiredDeltaV_m_s: 'requiredDeltaV_m_s',
-  newExpectedMissDistance_km: 'newExpectedMissDistance_km',
+  requiredDeltaVMS: 'requiredDeltaVMS',
+  newExpectedMissDistanceKm: 'newExpectedMissDistanceKm',
   collisionGroupId: 'collisionGroupId'
 };
 

@@ -54,13 +54,13 @@ model CollisionGroup {
 }
 
 model EvasionPlan {
-  id                         String         @id @default(uuid())
-  maneuverEpoch              DateTime
-  thrustDirection            String
-  requiredDeltaV_m_s         Float
-  newExpectedMissDistance_km Float
-  collisionGroup             CollisionGroup @relation(fields: [collisionGroupId], references: [id], onDelete: Cascade)
-  collisionGroupId           String         @unique
+  id                        String         @id @default(uuid())
+  maneuverEpoch             DateTime
+  thrustDirection           String
+  requiredDeltaVMS          Float
+  newExpectedMissDistanceKm Float
+  collisionGroup            CollisionGroup @relation(fields: [collisionGroupId], references: [id], onDelete: Cascade)
+  collisionGroupId          String         @unique
 }
 
 model SysInfo {
