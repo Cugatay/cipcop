@@ -9,8 +9,11 @@
 import { initTRPC } from "@trpc/server";
 import superjson from "superjson";
 import { ZodError } from "zod";
+import jwt from "jsonwebtoken";
 
 import { db } from "@/server/db";
+import { TRPCError } from "@trpc/server";
+import { env } from "@/env";
 
 /**
  * 1. CONTEXT
@@ -104,3 +107,28 @@ const timingMiddleware = t.middleware(async ({ next, path }) => {
  * are logged in.
  */
 export const publicProcedure = t.procedure.use(timingMiddleware);
+
+export const privateProcedure = t.procedure
+  .use(timingMiddleware)
+  .use(({ ctx, next }) => {
+    const token = ctx.headers.get("authorization")?.split("Bearer ")[1];
+
+    if (!token) {
+      throw new TRPCError({
+        code: "UNAUTHORIZED",
+        message: "No token provided",
+      });
+    }
+
+    try {
+      const decoded = jwt.verify(token, env.AUTH_SECRET) as { id: string };
+
+      return next({
+        ctx: {
+          session: { id: decoded.id },
+        },
+      });
+    } catch {
+      throw new TRPCError({ code: "UNAUTHORIZED" });
+    }
+  });

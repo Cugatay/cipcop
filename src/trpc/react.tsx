@@ -22,7 +22,7 @@ const getQueryClient = () => {
   return clientQueryClientSingleton;
 };
 
-export const api = createTRPCReact<AppRouter>();
+export const apiReact = createTRPCReact<AppRouter>();
 
 /**
  * Inference helper for inputs.
@@ -42,7 +42,7 @@ export function TRPCReactProvider(props: { children: React.ReactNode }) {
   const queryClient = getQueryClient();
 
   const [trpcClient] = useState(() =>
-    api.createClient({
+    apiReact.createClient({
       links: [
         loggerLink({
           enabled: (op) =>
@@ -55,6 +55,12 @@ export function TRPCReactProvider(props: { children: React.ReactNode }) {
           headers: () => {
             const headers = new Headers();
             headers.set("x-trpc-source", "nextjs-react");
+
+            const token = localStorage.getItem("token");
+            if (token) {
+              headers.set("authorization", `Bearer ${token}`);
+            }
+
             return headers;
           },
         }),
@@ -64,9 +70,9 @@ export function TRPCReactProvider(props: { children: React.ReactNode }) {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <api.Provider client={trpcClient} queryClient={queryClient}>
+      <apiReact.Provider client={trpcClient} queryClient={queryClient}>
         {props.children}
-      </api.Provider>
+      </apiReact.Provider>
     </QueryClientProvider>
   );
 }

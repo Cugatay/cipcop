@@ -10,6 +10,7 @@ export const env = createEnv({
     DATABASE_URL: z.string().url(),
     ST_IDENTIFIER: z.string(),
     ST_PASSWORD: z.string(),
+    AUTH_SECRET: z.string(),
 
     NODE_ENV: z
       .enum(["development", "test", "production"])
@@ -33,6 +34,7 @@ export const env = createEnv({
     ST_IDENTIFIER: process.env.ST_IDENTIFIER,
     ST_PASSWORD: process.env.ST_PASSWORD,
     DATABASE_URL: process.env.DATABASE_URL,
+    AUTH_SECRET: process.env.AUTH_SECRET,
     NODE_ENV: process.env.NODE_ENV,
     // NEXT_PUBLIC_CLIENTVAR: process.env.NEXT_PUBLIC_CLIENTVAR,
   },
