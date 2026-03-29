@@ -7,7 +7,8 @@ export const env = createEnv({
    * isn't built with invalid env vars.
    */
   server: {
-    DATABASE_URL: z.string().url(),
+    DATABASE_URL: z.string(),
+    TURSO_AUTH_TOKEN: z.string().optional(),
     ST_IDENTIFIER: z.string(),
     ST_PASSWORD: z.string(),
     AUTH_SECRET: z.string(),
@@ -34,6 +35,7 @@ export const env = createEnv({
     ST_IDENTIFIER: process.env.ST_IDENTIFIER,
     ST_PASSWORD: process.env.ST_PASSWORD,
     DATABASE_URL: process.env.DATABASE_URL,
+    TURSO_AUTH_TOKEN: process.env.TURSO_AUTH_TOKEN,
     AUTH_SECRET: process.env.AUTH_SECRET,
     NODE_ENV: process.env.NODE_ENV,
     // NEXT_PUBLIC_CLIENTVAR: process.env.NEXT_PUBLIC_CLIENTVAR,
